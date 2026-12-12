@@ -1,0 +1,9 @@
+[Flatpak Ref]
+Name=io.github.AtomicForge.Ada
+Branch=stable
+Title=ADA
+IsRuntime=false
+Url=https://atomicforge.github.io/ada-flatpak/repo/
+SuggestRemoteName=ada
+RuntimeRepo=https://dl.flathub.org/repo/flathub.flatpakrepo
+GPGKey=mDMEax2SWhYJKwYBBAHaRw8BAQdAytidSQgR+rDw8MH0y5n8mH5IwvVPnkUljEm+ETq0Hky0FkFEQSBGbGF0cGFrIFJlcG9zaXRvcnmIkwQTFgoAOxYhBF6fKetVr8RelAPW4LzTivhhiOSJBQJrHZJaAhsDBQsJCAcCAiICBhUKCQgLAgQWAgMBAh4HAheAAAoJELzTivhhiOSJyFUBAK9rtJ+Riip2vlvhKhRjjpOJxD1cIRD0MEOKlPKMDyOhAQCyr1qPnc8fAGLL5rrOmCbPbMK3+uBrUAG8CVKgGqhKBw==

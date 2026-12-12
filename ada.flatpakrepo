@@ -1,0 +1,6 @@
+[Flatpak Repo]
+Title=ADA
+Url=https://atomicforge.github.io/ada-flatpak/repo/
+Homepage=https://github.com/AtomicForge/ADA
+Comment=Encrypted chat client for your local Ollama server
+GPGKey=mDMEax2SWhYJKwYBBAHaRw8BAQdAytidSQgR+rDw8MH0y5n8mH5IwvVPnkUljEm+ETq0Hky0FkFEQSBGbGF0cGFrIFJlcG9zaXRvcnmIkwQTFgoAOxYhBF6fKetVr8RelAPW4LzTivhhiOSJBQJrHZJaAhsDBQsJCAcCAiICBhUKCQgLAgQWAgMBAh4HAheAAAoJELzTivhhiOSJyFUBAK9rtJ+Riip2vlvhKhRjjpOJxD1cIRD0MEOKlPKMDyOhAQCyr1qPnc8fAGLL5rrOmCbPbMK3+uBrUAG8CVKgGqhKBw==
